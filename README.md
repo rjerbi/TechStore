@@ -2,6 +2,10 @@
 
 Tableau de bord Power BI des ventes d'une chaîne de magasins d'électronique au premier semestre 2024 (chiffre d'affaires, marges, régions, produits et clients).
 
+## Dashboard
+
+![TechStore Power BI Dashboard](dashboard_1.png)
+
 ## Data
 - Sources : `Ventes.csv`, `Produits.csv`, `Magasins.csv`, `Clients.csv`.
 
