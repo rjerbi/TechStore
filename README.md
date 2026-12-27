@@ -1,4 +1,4 @@
-# Analyse des ventes TechStore
+# TechStore - Analyse des ventes
 
 Tableau de bord Power BI des ventes d'une chaîne de magasins d'électronique au premier semestre 2024 (chiffre d'affaires, marges, régions, produits et clients).
 
