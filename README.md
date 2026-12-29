@@ -9,6 +9,14 @@ Tableau de bord Power BI des ventes d'une chaîne de magasins d'électronique au
 ## Data
 - Sources : `Ventes.csv`, `Produits.csv`, `Magasins.csv`, `Clients.csv`.
 
+## Technologies utilisées
+
+- **Power BI** – Visualisation et tableaux de bord interactifs.
+- **Power Query (ETL)** – Extraction, nettoyage et transformation des données.
+- **DAX** – Mesures et indicateurs de performance (KPI).
+- **Data Modeling** – Modélisation en étoile.
+- **CSV** – Sources de données.
+
 ## Préparation des données (Power Query)
 
 - **Ventes :** colonnes renommées (`Identifiant Vente`, `Date de Vente`, `Montant HT`), date convertie, ajout de `Montant TTC` (HT × 1,20).
